@@ -1,0 +1,17 @@
+# Secrets & environment files
+.env
+.env.*
+*.key
+*.pem
+secrets.json
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Dependencies & temp artifacts
+node_modules/
+*.log
